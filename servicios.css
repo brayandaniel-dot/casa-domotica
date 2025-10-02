@@ -1,0 +1,407 @@
+   body {
+  font-family: "Libertinus Serif Display", system-ui;
+
+
+            margin: 0;
+            padding: 0;
+            background-color: #e9ecef;
+            color: #343a40;
+        }
+
+        nav {
+          
+            background: linear-gradient(90deg, #007BFF, #6610f2);
+            padding: 15px;
+            box-shadow: 0 2px 50px rgba(0, 0, 0, 1);
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 30px;
+            transition: background-color 0.3s, transform 0.3s;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1em;
+            letter-spacing: 1px;
+        }
+
+        nav ul li a:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+            border-radius: 30px;
+
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 3.5em;
+            color: #007BFF;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+   font-family: "Libertinus Serif Display", system-ui;
+        }
+
+#imgb1 img{
+  position: absolute;
+  left: 400px;
+  right: 400px;
+  bottom:150px;
+  height: 300px;
+  width: 300px;
+  font-size: 400px ;
+  border-radius: 20%;
+}
+  #imgb img{
+      position: absolute;
+  left: 400px;
+  height: 300px;
+  bottom: -300px;
+  width: 300px;
+  font-size: 400px ;
+  border-radius: 20%;
+  }
+  .service .button{
+    padding: 18px;
+  position: relative;
+  left: 80px;
+bottom: -30px;
+  }
+ 
+   
+  .button a{
+  text-decoration: none;
+color: rgb(17, 17, 17);
+  }
+  #mas{
+float: right;
+position: relative;
+bottom: 400px;
+right: 65px;
+padding: 10px 20px 5px 20px ;
+   width: 350px;
+   height: 300px;
+   
+    background-color: #0a0a0a;
+    border-radius: 25%;
+    opacity: 80%;
+     box-shadow: 0 2px 50px rgba(0, 0, 0, 1);
+        
+  }
+  #mas p{
+    color: rgb(244, 244, 245);
+     font-size: 19px;
+  }
+.button{
+
+  position: relative;
+  padding: 10px 20px;
+  border-radius: 7px;
+  border: 1px solid rgb(61, 106, 255);
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 2px;
+  background: transparent;
+  color: #0d0d0d;
+  overflow: hidden;
+  box-shadow: 0 0 0 0 transparent;
+  -webkit-transition: all 0.2s ease-in;
+  -moz-transition: all 0.2s ease-in;
+  transition: all 0.2s ease-in;
+  
+}
+
+.button:hover {
+  background: rgb(61, 106, 255);
+  box-shadow: 0 0 30px 5px rgba(0, 142, 236, 0.815);
+  -webkit-transition: all 0.2s ease-out;
+  -moz-transition: all 0.2s ease-out;
+  transition: all 0.2s ease-out;
+
+}
+
+.button:hover::before {
+  -webkit-animation: sh02 0.5s 0s linear;
+  -moz-animation: sh02 0.5s 0s linear;
+  animation: sh02 0.5s 0s linear;
+}
+
+.button::before {
+  content: '';
+  display: block;
+  width: 0px;
+  height: 86%;
+  position: absolute;
+  top: 7%;
+  left: 0%;
+  opacity: 0;
+  background: #fff;
+  box-shadow: 0 0 50px 30px #fff;
+  -webkit-transform: skewX(-20deg);
+  -moz-transform: skewX(-20deg);
+  -ms-transform: skewX(-20deg);
+  -o-transform: skewX(-20deg);
+  transform: skewX(-20deg);
+}
+
+@keyframes sh02 {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+
+.button:active {
+  box-shadow: 0 0 0 0 transparent;
+  -webkit-transition: box-shadow 0.2s ease-in;
+  -moz-transition: box-shadow 0.2s ease-in;
+  transition: box-shadow 0.2s ease-in;
+}
+
+
+.service img{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius: 50px;
+
+}        
+.contenedor-textos h3 span{
+background: #362ead;
+color: rgb(250, 250, 250);
+border-radius: 50%;
+display: inline-block;
+text-align: center;
+width: 40px;
+height: 40px;
+padding: 2px;
+box-shadow: 0 0 6px 0 rgb(0,0,0,5);
+margin-right: 5px;
+margin-left: 6px;
+margin-bottom: 20px;
+}
+        
+
+        .service {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            margin: 10px;
+            padding: 20px;
+            height: 400px;
+            width: 300px;
+            border-radius: 30px;
+          box-shadow: 0 2px 50px rgba(0, 0, 0, 1);
+            transition: transform 0.3s;
+        }
+
+        .service h3 {
+            
+            color: #6610f2;
+            
+            font-size: 1.8em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-align: center;
+           
+        }
+        .service h3 span{
+padding-right:5px ;
+        }
+
+        .service p {
+            font-size: 1.1em;
+            color: #495057;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(90deg, #007BFF, #6610f2);
+            color: white;
+         position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact-form h2 {
+            font-family: "Libertinus Serif Display", system-ui;
+            color: #007BFF;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        .contact-form input:focus, .contact-form textarea:focus {
+            border-color: #007BFF;
+            outline: none;
+        }
+
+        .contact-form button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            font-size: 1.1em;
+            letter-spacing: 1px;
+        }
+
+        .contact-form button:hover {
+            background-color: #0056b3;
+        }
+
+    
+
+        .carousel img {
+            width: 500px;
+            transition: transform 0.6s ease;
+        }
+
+        .carousel-container {
+            display: flex;
+            transition: transform 0.6s ease;
+        }
+        
+ul {
+  list-style: none;
+
+}
+.example-2 {
+  display:flex;
+  justify-content:left;
+  align-items:left;
+  flex-direction:row;
+column-gap: 3rem;
+}
+.example-2 .icon-content {
+  margin:0  10px;
+  position: relative;
+}
+.example-2 .icon-content .tooltip {
+  position: absolute;
+  top: 20px;
+  left: 40%;
+  transform: translateX(50%);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  opacity: 0;
+  visibility: hidden;
+  font-size: 14px;
+  transition: all 0.5s ease;
+}
+.example-2 .icon-content:hover .tooltip {
+  opacity: 1;
+  visibility:visible;
+  top: 5px;
+}
+.example-2 .icon-content a {
+  position:relative ;
+  overflow:hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  color: #f8f4f4;
+  background-color:transparent;
+  transition: all 0.3s ease-in-out;
+}
+.example-2 .icon-content a:hover {
+  box-shadow: 3px 2px 45px 0px rgb(0 0 0 / 12%);
+}
+.example-2 .icon-content a svg {
+  position: relative;
+  z-index: 1;
+  width: 30px;
+  height: 30px;
+}
+.example-2 .icon-content a:hover {
+  color: rgb(246, 241, 241);
+}
+.example-2 .icon-content a .filled {
+  position: absolute;
+  top: auto;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background-color: #000;
+  transition: all 0.5s ease-in-out ;
+}
+.example-2 .icon-content a:hover .filled {
+  height: 100%;
+  }
+
+.example-2 .icon-content a[data-social="whatsapp"] .filled,
+.example-2 .icon-content a[data-social="whatsapp"] ~ .tooltip {
+  background-color: black;
+}
+
+
+.example-2 .icon-content a[data-social="facebook"] .filled,
+.example-2 .icon-content a[data-social="facebook"] ~ .tooltip {
+  background-color: #000;}
+
+
+
+
+.example-2 .icon-content a[data-social="instagram"] .filled,
+.example-2 .icon-content a[data-social="instagram"] ~ .tooltip {
+  background-color: #000;
+}
+.example-2 .icon-content a[data-social="youtube"] .filled,
+.example-2 .icon-content a[data-social="youtube"] ~ .tooltip {
+  background-color: #0e0e0e;
+}
